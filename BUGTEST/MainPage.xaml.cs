@@ -11,7 +11,7 @@
 
         private async void OnCounterClicked(object sender, EventArgs e)
         {
-            Shell.Current.GoToAsync(nameof(NewPage1));
+            await Shell.Current.GoToAsync(nameof(NewPage1));
         }
     }
 

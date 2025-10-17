@@ -5,7 +5,7 @@
              Title="NewPage1">
 
     <Shell.BackButtonBehavior>
-        <BackButtonBehavior IconOverride="arrow.jpg" Command="{Binding BackCommand}"/>
+        <BackButtonBehavior IconOverride="arrow2.png" Command="{Binding BackCommand}"/>
     </Shell.BackButtonBehavior>
     <VerticalStackLayout>
         <Label 
